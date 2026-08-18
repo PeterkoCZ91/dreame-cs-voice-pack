@@ -2,6 +2,10 @@
 
 > Neoficiální český hlasový balíček pro robotické vysavače Dreame s podporou instalace přes integraci Dreame Vacuum v Home Assistantu.
 
+## Použitá integrace
+
+Balíček se instaluje pomocí akce `dreame_vacuum.vacuum_install_voice_pack` z integrace [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum).
+
 ## Stav projektu
 
 České texty jsou po jazykové korektuře. Testovací balíček hlasem `cs-CZ-VlastaNeural` byl úspěšně nainstalován na Dreame L40s Pro Ultra.
