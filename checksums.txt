@@ -1,1 +1,3 @@
 dreame_cs_vlasta_v1.0.0.tar.gz  6d7f5d0718a75be81effd3e8576b0c4d  13828789 bytes
+dreame_cs_antonin_v1.1.0.tar.gz  b5a4d6350fc1711fe9460f9637d488ac  12122780 bytes
+dreame_cs_vlasta_vtipny_v1.1.0.tar.gz  add9e905331329e064bbc40214c3d6dd  14014526 bytes

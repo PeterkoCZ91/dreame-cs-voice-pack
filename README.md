@@ -8,17 +8,32 @@ Balíček se instaluje pomocí akce `dreame_vacuum.vacuum_install_voice_pack` z 
 
 ## Stav projektu
 
-České texty jsou po jazykové korektuře. Testovací balíček hlasem `cs-CZ-VlastaNeural` byl úspěšně nainstalován na Dreame L40s Pro Ultra.
+České texty jsou po jazykové korektuře. Na Dreame L40s Pro Ultra byly úspěšně
+ověřeny věcná i vtipná varianta hlasu `cs-CZ-VlastaNeural`.
+
+- K dispozici jsou věcná Vlasta, věcný Antonín a samostatná vtipná Vlasta.
 
 - Hlas: Vlasta (ženský hlas Azure Neural).
-- Poslední kontrola CSV: 594 kódů, z toho 583 mluvených hlášek a 11 neřečových zvuků.
+- Poslední kontrola CSV: 594 kódů, z toho 583 mluvených hlášek a 11 systémových zvukových efektů.
 - Test potvrdil aktivní `voice_packet_id: cs`; toto vydání je určeno pro komunitní použití.
 
 ## Co balíček obsahuje
 
 - 583 českých hlasových hlášek ve formátu OGG/Vorbis.
-- 11 původních neřečových zvuků, které robot používá místo syntetického hlasu.
+- 11 původních systémových zvukových efektů, které robot používá místo syntetického hlasu.
 - Tar.gz archiv, kontrolní součet MD5 a velikost archivu v bajtech pro instalaci.
+
+## Varianty ve vydání v1.1.0
+
+| Balíček | Hlas a styl | MD5 | Velikost |
+| --- | --- | --- | ---: |
+| `dreame_cs_antonin_v1.1.0.tar.gz` | Antonín, věcná čeština | `b5a4d6350fc1711fe9460f9637d488ac` | 12 122 780 B |
+| `dreame_cs_vlasta_vtipny_v1.1.0.tar.gz` | Vlasta, mírně vtipná čeština | `add9e905331329e064bbc40214c3d6dd` | 14 014 526 B |
+
+Oba archivy jsou součástí [vydání v1.1.0](https://github.com/PeterkoCZ91/dreame-cs-voice-pack/releases/tag/v1.1.0).
+Vtipná varianta mění jen 43 běžných stavových hlášek; chyby, bezpečnostní pokyny,
+údržba a informace o baterii či vodě zůstávají věcné. Přesný seznam změn je v
+souboru [dreame_cs_vtipny_balicek_navrh.md](dreame_cs_vtipny_balicek_navrh.md).
 
 ## Kompatibilita
 
@@ -67,7 +82,7 @@ Hlas lze změnit zpět v aplikaci Dreame nebo opětovnou instalací známého p�
 
 ## Licence a poděkování
 
-Neřečové zvuky a struktura balíčku vycházejí z projektu [v1k70rk4/dreame_hu_tts](https://github.com/v1k70rk4/dreame_hu_tts), který je vydaný pod licencí MIT. Text licence je v souboru [LICENSE](LICENSE).
+Systémové zvukové efekty a struktura balíčku vycházejí z projektu [v1k70rk4/dreame_hu_tts](https://github.com/v1k70rk4/dreame_hu_tts), který je vydaný pod licencí MIT. Text licence je v souboru [LICENSE](LICENSE).
 
 ## Bezpečnost a soukromí
 

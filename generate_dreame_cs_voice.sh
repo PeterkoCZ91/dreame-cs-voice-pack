@@ -8,25 +8,65 @@ readonly KEY_FILE="$HOME/.config/azure/speech.key"
 readonly REGION_FILE="$HOME/.config/azure/speech.region"
 
 usage() {
-  echo "Použití: $0 cs-CZ-AntoninNeural | cs-CZ-VlastaNeural" >&2
+  echo "Použití: $0 HLAS [--overrides SOUBOR] [--label NAZEV]" >&2
+  echo "HLAS: cs-CZ-AntoninNeural | cs-CZ-VlastaNeural" >&2
 }
 
-[[ $# -eq 1 ]] || { usage; exit 2; }
+[[ $# -ge 1 ]] || { usage; exit 2; }
 VOICE="$1"
+shift
 case "$VOICE" in
   cs-CZ-AntoninNeural|cs-CZ-VlastaNeural) ;;
   *) usage; exit 2 ;;
 esac
 
+LABEL="${VOICE#cs-CZ-}"
+OVERLAYS=""
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --overrides)
+      [[ $# -ge 2 ]] || { usage; exit 2; }
+      OVERLAYS="$2"
+      shift 2
+      ;;
+    --label)
+      [[ $# -ge 2 ]] || { usage; exit 2; }
+      LABEL="$2"
+      shift 2
+      ;;
+    *)
+      usage
+      exit 2
+      ;;
+  esac
+done
+[[ "$LABEL" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "Neplatný název varianty." >&2; exit 2; }
+
 for program in curl ffmpeg tar md5sum; do
   command -v "$program" >/dev/null || { echo "Chybí program: $program" >&2; exit 1; }
 done
 [[ -f "$CSV" && -d "$SOUNDS" ]] || { echo "Chybí CSV nebo sound-ogg." >&2; exit 1; }
+[[ -z "$OVERLAYS" || -f "$OVERLAYS" ]] || { echo "Chybí soubor s překryvy." >&2; exit 1; }
 [[ -r "$KEY_FILE" && -r "$REGION_FILE" ]] || { echo "Chybí přístup k Azure Speech konfiguraci." >&2; exit 1; }
 
-OUT="$ROOT/build/${VOICE#cs-CZ-}"
+declare -A overrides=()
+declare -A base_codes=()
+while IFS=';' read -r code text; do
+  [[ "$code" == "Code" ]] && continue
+  base_codes["$code"]=1
+done < "$CSV"
+if [[ -n "$OVERLAYS" ]]; then
+  while IFS=';' read -r code text; do
+    [[ "$code" == "Code" ]] && continue
+    [[ "$code" =~ ^[0-9]+$ && -n "$text" ]] || { echo "Neplatný řádek v překryvech." >&2; exit 1; }
+    [[ -n "${base_codes[$code]+x}" ]] || { echo "Neznámý kód v překryvech: $code" >&2; exit 1; }
+    overrides["$code"]="$text"
+  done < "$OVERLAYS"
+fi
+
+OUT="$ROOT/build/$LABEL"
 OGG="$OUT/ogg"
-ARCHIVE="$OUT/dreame_cs_${VOICE#cs-CZ-}.tar.gz"
+ARCHIVE="$OUT/dreame_cs_${LABEL}.tar.gz"
 INFO="$ARCHIVE.txt"
 mkdir -p "$OGG"
 
@@ -63,6 +103,7 @@ while IFS=';' read -r code text; do
   if [[ "$code" == s* ]]; then
     cp "$SOUNDS/${code#s}.ogg" "$OGG/${code#s}.ogg"
   else
+    [[ -n "${overrides[$code]+x}" ]] && text="${overrides[$code]}"
     synthesize "$code" "$text"
   fi
 done < "$CSV"
