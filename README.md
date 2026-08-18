@@ -40,9 +40,9 @@ target:
   entity_id: vacuum.vase_entita
 data:
   lang_id: cs
-  url: https://raw.githubusercontent.com/<ucet>/<repo>/main/<soubor>
-  md5: "<md5-vydani>"
-  size: <velikost-v-bajtech>
+  url: https://github.com/PeterkoCZ91/dreame-cs-voice-pack/releases/download/v1.0.0/dreame_cs_vlasta_v1.0.0.tar.gz
+  md5: "6d7f5d0718a75be81effd3e8576b0c4d"
+  size: 13828789
 ```
 
 4. Po dokončení zkontrolujte atribut `voice_packet_id` entity vysavače. Očekávaná hodnota je `cs`.
