@@ -1,0 +1,595 @@
+Code;Text
+s0;Indítási hang.
+1;Čekám na konfiguraci sítě.
+2;Nepodařilo se připojit k síti Wi-Fi. Zkontrolujte prosím heslo k Wi-Fi a zkuste to znovu.
+3;Nepodařilo se připojit k serveru. Zkontrolujte prosím místní síť a zkuste to znovu.
+4;Robot ukončil režim konfigurace sítě.
+5;Připojení k síti proběhlo úspěšně.
+6;Připojení k síti se nezdařilo. Zkuste to prosím znovu.
+7;Začínám úklid.
+8;Začínám bodový úklid.
+9;Začínám naplánovaný úklid.
+10;Pokračuji v úklidu.
+11;Pozastaveno.
+12;Úklid je dokončen.
+13;Vracím se do stanice nabít.
+14;Nízká úroveň baterie. Vracím se do stanice nabít. Po nabití budu pokračovat v práci.
+15;Vracím se na výchozí místo.
+16;Nízká úroveň baterie. Vracím se na výchozí místo. Prosím, nabijte mě.
+17;Umístěte prosím robota do stanice k nabití.
+18;Nabíjení.
+19;Před vypnutím robota ho prosím sejměte ze stanice.
+20;Nízká úroveň baterie.
+21;Nízká úroveň baterie. Robot se vypne.
+22;Umístěte prosím robota na místo určené k úklidu.
+23;Nádrž na vodu je nasazena.
+24;Zkontrolujte prosím, zda je nádrž na vodu správně nasazena.
+25;Nízká úroveň baterie. Nemohu provést naplánovaný úklid.
+26;Obnovuji tovární nastavení.
+27;Probíhá aktualizace. Potrvá přibližně pět minut. Nevypínejte robota a nespouštějte úklid.
+28;Aktualizace proběhla úspěšně.
+29;Aktualizace se nezdařila. Zkuste to prosím znovu.
+30;Zjišťuji svou polohu. Chvíli prosím počkejte.
+31;Určení polohy se nezdařilo. Mapa není platná. Robot začne nový úklid.
+32;Zaznamenal jsem změny v prostředí. Stiskněte prosím tlačítko a spusťte nový úklid.
+33;Chyba vizuálního navigačního senzoru. Vyčistěte ho prosím a restartujte robota.
+34;Sáček na prach není nasazen. Prosím, nasaďte ho.
+35;Chyba hlavního kartáče. Zkontrolujte ho prosím a vyčistěte.
+36;Chyba bočního kartáče. Zkontrolujte ho prosím a vyčistěte.
+37;Chyba pravého kola. Zkontrolujte ho prosím a vyčistěte.
+38;Chyba levého kola. Zkontrolujte ho prosím a vyčistěte.
+39;Vyčistěte prosím senzor proti pádu.
+40;Robot uvízl. Přemístěte ho prosím a spusťte znovu.
+41;Kola robota jsou ve vzduchu. Postavte prosím robota zpět na zem.
+42;Zkontrolujte prosím filtr a vyčistěte ho.
+43;Chyba nárazníku. Jemně na nárazník prosím poklepejte a ověřte, zda se vrací zpět.
+44;Došlo k chybě. Podívejte se prosím do návodu k použití nebo kontaktujte zákaznickou podporu.
+45;Haló, jsem tady.
+46;Robot a telefon jsou propojeny. Vraťte se prosím do aplikace a vyčkejte na výsledek.
+47;Začínám nabíjení.
+48;Nízká úroveň baterie. Vracím se do stanice.
+49;Zjistil jsem silné magnetické pole. Přemístěte prosím robota a zkuste to znovu.
+50;Chyba nabíjení. Vyčistěte prosím nabíjecí kontakty.
+51;Baterie je příliš horká nebo příliš studená. Počkejte prosím, až se její teplota vrátí do normálu. Potom můžete pokračovat v používání.
+52;Robot je nakloněný. Postavte ho prosím na rovnou plochu a spusťte znovu.
+53;Zjistil jsem virtuální zakázanou zónu. Přemístěte prosím robota a spusťte ho znovu.
+54;Určení polohy proběhlo úspěšně. Pokračuji v úklidu.
+55;Určení polohy proběhlo úspěšně. Vracím se do stanice.
+56;Začínám úklid vybrané místnosti.
+57;Začínám úklid zóny.
+58;Pokračuji v úklidu.
+59;Mopování je dokončeno. Vyprázdněte prosím včas nádrž na špinavou vodu.
+60;Chyba optického senzoru pohybu. Vyčistěte ho prosím a spusťte robota znovu.
+61;Začínám mopování.
+62;Začínám úklid s dálkovým ovládáním.
+63;Nádrž na vodu byla vyjmuta.
+64;Určení polohy se nezdařilo. Mapa je neplatná. Robot se vrací do stanice.
+65;Pokračuji v návratu do stanice.
+66;Filtr je opotřebovaný. Vyměňte ho prosím včas.
+67;Boční kartáč je opotřebovaný. Vyměňte ho prosím včas.
+68;Hlavní kartáč je opotřebovaný. Vyměňte ho prosím včas.
+69;Cesta úklidu je zablokovaná. Přemístěte prosím robota a spusťte ho znovu.
+70;Sejměte prosím mopovací pad a vyčistěte ho.
+71;Chyba laserového senzoru. Zkontrolujte prosím laserový senzor a vyčistěte ho.
+72;Zkontrolujte prosím, zda není zaseknutý kryt laserového senzoru.
+73;Chyba senzoru okrajů. Zkontrolujte ho prosím a vyčistěte.
+74;Vyčistěte prosím senzory překážek.
+75;Filtr může být vlhký nebo ucpaný.
+76;Spouštím bodový úklid.
+77;Spusťte prosím robota mimo koberec.
+78;Vyčistěte prosím 3D senzor pro objíždění překážek.
+79;Chyba 3D senzoru pro objíždění překážek. Restartujte prosím robota nebo kontaktujte zákaznickou podporu.
+80;Vysílač 3D senzoru pro objíždění překážek je vadný. Restartujte prosím robota nebo kontaktujte zákaznickou podporu.
+81;Chyba ultrazvukového senzoru. Restartujte prosím robota nebo kontaktujte zákaznickou podporu.
+82;Spouštím mapování.
+83;Pokračuji v mapování.
+84;Mapování je dokončeno.
+85;Určení polohy proběhlo úspěšně. Pokračuji v mapování.
+86;Určení polohy se nezdařilo. Mapování začíná znovu.
+87;Nízká úroveň baterie. Vracím se do stanice.
+88;Zapínám režim dálkového ovládání.
+89;Pokračuji v nabíjení.
+90;Pokračuji v úklidu.
+91;Nádrž na čistou vodu není nasazena. Nasaďte ji prosím, aby robot mohl pokračovat v práci.
+92;Nádrž na špinavou vodu není nasazena. Nasaďte ji prosím, aby robot mohl pokračovat v práci.
+93;V nádrži na čistou vodu není dost vody. Doplňte prosím vodu, aby robot mohl pokračovat v práci.
+94;Nádrž na špinavou vodu je plná. Vylijte prosím špinavou vodu, aby robot mohl pokračovat v práci.
+95;Mycí vanička pro mopovací pad není nasazena. Robot se nemůže vrátit do stanice.
+96;Mycí vanička pro mopovací pad přetekla. Zkontrolujte prosím, zda není ucpaný odtok vody.
+97;Sáček na prach není nasazen. Nasaďte ho prosím, aby robot mohl pokračovat v práci.
+98;Sáček na prach je plný. Vyměňte ho prosím.
+99;Horní kryt prostoru pro nabíjení a sáček na prach není zavřený. Zavřete ho prosím, aby robot mohl pokračovat v práci.
+100;Vzduchový kanál prostoru pro nabíjení a sáček na prach je ucpaný. Zkontrolujte ho prosím.
+101;Horní kryt automatické vysypávací stanice není zavřený nebo není nasazený sáček na prach. Zavřete prosím horní kryt nebo nasaďte sáček.
+102;Sáček na prach je plný nebo je ucpaný vzduchový kanál. Vyměňte prosím včas sáček za nový nebo vyčistěte vzduchový kanál.
+103;Mycí vanička pro mopovací pad je nasazena. Robot pokračuje v práci.
+104;Mycí vanička pro mopovací pad není nasazena. Ujistěte se prosím, že je vanička nasazena a že jsou západky na obou jejích stranách pevně zajištěné.
+105;Spouštím úklid.
+106;Spouštím čištění mopovacího padu.
+107;Spouštím sušení mopovacího padu.
+108;Hladina vody v mycí vaničce není správná. Vyčistěte ji prosím včas, aby nedošlo k ucpání.
+109;Závada nádrže na špinavou vodu. Ujistěte se prosím, že je nádrž nasazena, a včas z ní vylijte špinavou vodu.
+110;Spouštím automatické vysypávání.
+111;Mopovací pady nejsou nasazené. Nasaďte je prosím, aby robot mohl pokračovat v práci.
+112;Před použitím vraťte robota do samočisticí stanice.
+113;Úkol je dokončen. Vyprázdněte prosím včas nádobu na prach.
+114;Mopovací pady jsou nasazené.
+115;Mopovací pady byly sejmuty.
+116;Dětský zámek je zapnutý. Tlačítka jsou zamknutá.
+117;Dětský zámek je vypnutý. Tlačítka jsou odemknutá.
+118;Tlačítka jsou uzamčena. Odemknete je dlouhým stisknutím tlačítka stanice.
+119;Tlačítka jsou zamknutá.
+120;Tlačítka jsou odemknutá.
+121;Robot a telefon jsou propojeny. Vraťte se prosím do aplikace a vyčkejte na dokončení připojení k síti.
+122;Průběžně zjišťuji svou polohu. Chvíli prosím počkejte.
+126;Začínám úklid.
+127;Začínám bodový úklid.
+128;Začínám bodové mopování.
+129;Začínám naplánovaný úklid.
+130;Začínám naplánované mopování.
+131;Začínám bodový úklid.
+132;Začínám bodové mopování.
+133;Začínám úklid vybrané místnosti.
+134;Začínám mopování vybrané místnosti.
+135;Začínám úklid zóny.
+136;Začínám mopování zóny.
+137;Pokračuji v úklidu.
+138;Pokračuji v mopování.
+139;Vracím se do stanice k samočištění.
+140;Zjistil jsem změnu prostředí. Vracím se do samočisticí stanice.
+141;Chyba mopovacího padu. Zkontrolujte ho prosím a vyčistěte.
+142;Mopovací pad je opotřebovaný. Vyměňte ho prosím včas.
+143;Úklid je dokončen.
+144;Mopování je dokončeno.
+145;Určení polohy proběhlo úspěšně. Pokračuji v úklidu.
+146;Určení polohy proběhlo úspěšně. Pokračuji v mopování.
+148;Vracím se do stanice k samočištění.
+149;Do určené oblasti se nedostanu. Zkuste prosím odstranit překážky z cesty.
+150;Do určené oblasti se nedostanu. Zkuste prosím z cesty odstranit zakázané zóny.
+151;Cesta je zablokovaná. Odstraňte prosím překážky kolem robota.
+152;Cesta je zablokovaná. Zkuste smazat zakázané zóny nebo přesuňte robota mimo tuto oblast.
+153;Robot je v zakázané zóně. Přesuňte prosím robota mimo tuto oblast.
+154;Příkaz byl zadán příliš často. Zkuste to prosím později.
+155;Vracím se do stanice pro nabíjení a čištění mopu.
+156;Mycí vanička je vyjmutá.
+157;Už jsem ve stanici pro nabíjení a čištění mopu.
+162;Kamera je zapnutá.
+163;Sledování kamerou.
+164;Úkol byl dokončen.
+166;Odstraňte prosím cizí předměty zamotané do mopovacího padu.
+169;Sušení mopovacího padu je dokončeno.
+170;Všechna tlačítka jsou uzamčena. Odemknete je stisknutím a podržením tlačítek na stanici.
+171;Funkce rozpoznávání AI je zapnutá.
+172;Funkce rozpoznávání AI je vypnutá.
+173;Vyměňte prosím dezinfekční modul se stříbrnými ionty.
+177;Opouštím stanici.
+179;Mopovací pad je vyčištěný. V nádrži na čistou vodu není dostatek vody. Doplňte prosím nádrž na čistou vodu a vyprázdněte nádrž na špinavou vodu.
+181;Není dostatek vody. Doplňte prosím nádrž na čistou vodu.
+186;Zkontrolujte prosím nádrž na čistou vodu.
+187;Bude to trvat přibližně pět až deset minut.
+188;Automatický návrat do stanice je aktivován.
+190;Dobře, začínám úklid.
+191;Dobře, začínám vysávání a mopování.
+192;Dobře, začínám mopování.
+193;Dobře, začínám vysávání.
+194;Probíhá úklid.
+195;Dobře, začínám úklid místnosti. Zkontrolujte prosím, že jsou dveře otevřené.
+196;Dobře, začínám vysávat podlahu. Zkontrolujte prosím, že jsou dveře otevřené.
+197;Dobře, začínám mopovat podlahu. Zkontrolujte prosím, že jsou dveře otevřené.
+198;Dobře, začínám vysávat a mopovat podlahu. Zkontrolujte prosím, že jsou dveře otevřené.
+199;Tuto místnost se nepodařilo rozpoznat. Otevřete aplikaci a zkontrolujte název místnosti.
+s200;Kikapcsolási hang
+201;Dobře, pokračuji v práci.
+202;Dobře, úkol je dokončen. Vracím se do stanice.
+203;Dobře, vracím se do stanice.
+204;Dobře, začínám mapování. Zkontrolujte prosím, že jsou všechny dveře otevřené.
+205;Dobře, opouštím stanici.
+206;Dobře, pokusím se vás najít.
+207;Bohužel jsem vás nenašel. Postavte se prosím do mého zorného pole.
+208;Našel jsem vás, jdu uklízet.
+209;Dobře, vracím se do stanice vyčistit mopovací pad.
+210;Dobře, vyčistím mopovací pad.
+211;Bohužel se nejdřív musím vrátit do stanice.
+212;Dobře, spouštím automatické vyprázdnění.
+213;Bohužel se nejdřív musím vrátit do stanice.
+214;Probíhá sušení.
+215;Dobře, začínám sušení.
+216;Bohužel je nejdřív potřeba nasadit mopovací pad.
+217;Je již nastaveno nejvyšší sání.
+218;Je již nastaveno nejnižší sání.
+219;Je již nastavena nejvyšší úroveň vlhkosti.
+220;Minimální úroveň vlhkosti.
+221;Dobře.
+222;Je nastaven tichý režim sání.
+223;Je nastaven standardní režim sání.
+224;Je nastaven silný režim sání.
+225;Je nastaven turbo režim sání.
+226;Vlhkost mopovacího padu je nastavena na mírně suchou.
+227;Vlhkost mopovacího padu je nastavena na vlhkou.
+228;Vlhkost mopovacího padu je nastavena na mokrou.
+229;Dnes
+230;Dnes je dvacátého prvního února 2022.
+231;Dnes je pondělí.
+232;Dnes je úterý.
+233;Dnes je středa.
+234;Dnes je čtvrtek.
+235;Dnes je pátek.
+236;Dnes je sobota.
+237;Dnes je neděle.
+238;Dobře, úkol je pozastaven.
+244;Láhev s čisticím prostředkem je nasazená.
+245;Počet map dosáhl limitu. Smažte jednu mapu a zkuste to znovu.
+246;Jsem tady.
+247;Omlouvám se, nerozumím.
+248;Mopovací pad není nasazený. Nasaďte ho prosím a zkuste to znovu.
+249;Právě pracuji. Ukončete prosím aktuální úkol a zkuste to znovu.
+250;Jsem v režimu mopování. Přepněte prosím nejdřív do režimu vysávání nebo do režimu vysávání a mopování.
+251;Jsem v režimu vysávání. Přepněte prosím nejdřív do režimu mopování nebo do režimu vysávání a mopování.
+252;Hotovo, ukončil jsem vlastní režim úklidu.
+253;Nastavil jsem maximální hlasitost.
+254;Nastavil jsem minimální hlasitost.
+255;Tento úkol lze provést pouze se zapnutou funkcí AI.
+257;Sledování kamerou bylo přerušeno.
+258;Zjišťuji svou polohu. Začínám hlídkovat.
+259;Zjišťuji svou polohu. Přesouvám se na určené místo.
+260;Zjišťuji svou polohu. Pokračuji v hlídkování.
+261;Zjišťuji svou polohu. Pokračuji v cestě na určené místo.
+262;Určení polohy se nezdařilo.
+263;Odstraňte prosím cizí předměty z hlavního kartáče. Umístěte robota znovu na místo a spusťte ho.
+264;Úkol je dokončen. Vyčistěte prosím sáček na prach a mycí vaničku.
+266;Vyměňte prosím čisticí prostředek.
+267;Vyčistěte prosím senzory.
+269;Zkuste to prosím znovu po dokončení aktuálního úkolu.
+s274;Ding hang
+275;Tento příkaz není podporován. Další hlasové příkazy najdete v aplikaci.
+276;Tento úkol robot nepodporuje.
+277;Dobře, jdu uklízet.
+278;Dobře, sušení je dokončeno.
+279;Robot právě vysává. Ukončete prosím úkol a zkuste to znovu.
+280;Začínám vlastní úklid.
+281;Robot se automaticky vyprazdňuje. Zkuste to prosím později.
+282;Robot čistí mopovací pad. Zkuste to prosím později.
+283;Robot není ve stanici. Zkuste to prosím později.
+284;Dobře, úklid začne po dokončení všech aktuálních úkolů.
+285;Zůstaňte prosím na místě, ať vás najdu.
+286;Vytvořte prosím mapu a zkuste to znovu.
+287;Dobře, přepnul jsem na tiché sání.
+288;Dobře, přepnul jsem na standardní sání.
+289;Dobře, přepnul jsem na silné sání.
+290;Dobře, přepnul jsem na turbo sání.
+291;Dobře, přepnul jsem na mírně suchý režim.
+292;Dobře, přepnul jsem na vlhký režim.
+293;Volání je povoleno.
+294;Volání je zakázáno.
+296;Chyba nádrže na špinavou vodu. Zkontrolujte prosím, zda není nádrž na špinavou vodu plná.
+297;Pokud je láhev s čisticím prostředkem nasazená a prostředek jste ještě nepoužili, resetujte ji prosím v aplikaci.
+298;Začíná samočištění stanice. Vyčistěte ji prosím uvnitř čisticím kartáčem nebo hadříkem. Za tři minuty se mycí vanička vypustí.
+299;Láhev s čisticím prostředkem a modul automatického dávkování jsou nasazené.
+300;Robot toto příslušenství nepodporuje.
+301;Nabíjím se.
+302;Pracuji.
+303;Ztratil jsem orientaci.
+304;Síť je připojena.
+305;Dobře, začíná samočištění stanice. Vyčistěte ji prosím uvnitř čisticím kartáčem nebo hadříkem. Za tři minuty se mycí vanička vypustí.
+306;Omlouvám se, nerozumím. Nastavte prosím připojení k síti a zkuste to znovu.
+307;Nabíjím se.
+308;Omlouvám se, nerozuměl jsem. Oslovte mě prosím znovu a zkuste to.
+309;Našel jsem vás. Vyrážím.
+310;Dobře, odjíždím.
+311;Mopovací pady jsou sejmuté.
+312;Informace o používání tohoto příslušenství nejsou dostupné. Vyměňte ho prosím, až to bude potřeba.
+313;Signál sítě je slabý. Přeneste mě prosím na místo s lepším signálem.
+314;Tento příkaz není podporován. Můžete mě však požádat, abych se otočil.
+315;Mopovací pad není ve stanici. Vraťte ho do stanice a zkuste to znovu, nebo ho nasaďte ručně.
+316;Ve stanici už mopovací pad je.
+317;Tento příkaz není podporován, protože robot provádí vlastní nastavený úklid. Upravte ho prosím v aplikaci.
+318;Mopovací pad je vyčištěný.
+319;Mopovací pady se nepodařilo sejmout. Sejměte je prosím ručně.
+320;Mopovací pady se nepodařilo nasadit. Nasaďte je prosím ručně.
+321;Začínám intenzivní mopování skvrn.
+322;Omlouvám se, nerozuměl jsem, co jste řekl. Zkuste říct: „Ahoj Dreame, co všechno umíš?“ Poznáte tak všechny mé schopnosti.
+323;Omlouvám se, tak úplně nerozumím. V aplikaci si můžete zobrazit všechny hlasové příkazy, které podporuji.
+324;Právě myji mopovací pad. Probuďte mě prosím znovu, až mytí skončí.
+328;Tento příkaz můžete zadat jen během úklidu.
+329;Začíná automatický test. Neodebírejte mě prosím ze stanice.
+330;Zkuste to znovu po dokončení automatického testu.
+331;Nenašel jsem žádnou chybu. Zařízení můžete klidně používat.
+332;Zjistil jsem chybu. Podrobnosti najdete v aplikaci.
+s337;Telefoncsörgés
+338;Videohovor je připojen.
+339;Hovor byl odmítnut.
+340;Nikdo neodpovídá.
+341;Našel jsem vás. Začínám vás sledovat. Sledování ukončíte příkazem „Ukončit“.
+342;Kde jste? Postavte se prosím asi 1,5 metru ode mě.
+343;Ztratil jsem vás. Jdete příliš rychle. Postavte se prosím asi 1,5 metru ode mě a počkejte, až vás znovu najdu.
+344;Dobře, po vysávání začne mopování.
+346;Zařízení je uzamčeno. Kontaktujte prosím zákaznickou podporu.
+349;Ujistěte se, že je stanice zapnutá, a postavte robota na stanici. Tím spustíte aktivaci.
+350;Začínám aktivaci stanice.
+351;Stanice je aktivována.
+352;Aktivace stanice se nezdařila. Řešení najdete v aplikaci.
+355;Málo vody. Doplňte prosím nádrž na čistou vodu.
+356;Chyba přetrvává. Naplánovaný úkol byl zrušen.
+360;Vypouštím vodu z nádrže robota.
+361;Vypouštění vody z nádrže robota je dokončeno.
+362;Mopovací pad se posunul. Budu pokračovat vysáváním.
+363;Vysávání je dokončeno. Začínám mopování.
+364;Začínám nastavovat spouštěcí kód videa.
+365;Funkce živého videa je vypnutá.
+366;Našel jsem skvrnu. Začínám úklid znečištěného místa.
+367;Dobře, spouštím požadované čištění skvrny.
+368;Našel jsem skvrnu. Po umytí mopovacího padu se vrátím a uklidím ji.
+369;Dobře, začínám místní čištění skvrny.
+371;Vyjměte prosím mycí vaničku.
+372;Začínám vypouštět čistou vodu.
+373;Vypouštění vody je dokončeno. Počkejte prosím 10 sekund, dokud nečistoty nezměknou, a poté je vydrhněte.
+374;Vyčistěte prosím dno stanice kartáčem nebo hadříkem. Za 20 sekund začnu odčerpávat špinavou vodu.
+375;Nasuňte prosím nečistoty k sacímu otvoru uprostřed dna stanice. Odčerpávání vody potrvá 30 sekund.
+376;Odčerpání špinavé vody je dokončeno. Umyjte prosím mycí vaničku zvlášť a vraťte ji do stanice.
+377;Toto zařízení nemůže nastavit síť. Obraťte se prosím na zákaznickou podporu.
+378;Heslo k síti Wi-Fi je nesprávné, připojení se nezdařilo. Nastavte prosím síť znovu.
+379;Nenašel jsem žádnou síť Wi-Fi. Připojte se prosím k síti 2,4 GHz, přeneste robota blíž k routeru a zkuste to znovu.
+380;Nepodařilo se získat IP adresu. Zkontrolujte prosím nastavení routeru.
+381;Nepodařilo se připojit k serveru EMQ. Zkontrolujte prosím poskytovatele internetu.
+382;Připojení k síti se nezdařilo. Zkontrolujte prosím poskytovatele internetu.
+383;Toto zařízení nemůže nastavit síť. Obraťte se prosím na zákaznickou podporu.
+384;Chyba modulu přívodu vody. V nádrži na čistou vodu není voda.
+385;Začínám připojení k síti.
+386;Nádrž na špinavou vodu v robotovi je plná. Vrátím se ji vyprázdnit a poté budu pokračovat v práci.
+388;Tato zóna je skrytá. Přeneste prosím robota do platné oblasti a zkuste to znovu.
+389;Zasunutí laserového senzoru se nezdařilo. Zkontrolujte prosím, zda není zaseknutý.
+390;Vysunutí laserového senzoru se nezdařilo. Zkontrolujte prosím, zda není zaseknutý.
+391;V současné poloze nemohu vysunout laserový senzor. Přeneste prosím robota na otevřené místo a spusťte úkol znovu.
+392;V inteligentním režimu nelze měnit parametry úklidu.
+393;Vnitřní nádrž na špinavou vodu v robotovi je příliš znečištěná. Vyjměte ji prosím a vyčistěte.
+394;Mycí vanička přestala fungovat.
+396;Začínám vypouštět modul přívodu vody. Potrvá to přibližně 3 minuty.
+397;Vypouštění modulu přívodu vody je dokončeno.
+398;Mapování je dokončeno. Zkontrolujte prosím mapu v aplikaci a vraťte mě na stanici.
+399;Úkol je dokončen. Vraťte mě prosím na stanici.
+400;Samočištění je dokončeno. Nyní můžete robota přenést do požadovaného patra a stisknutím tlačítka pokračovat v práci.
+401;Vraťte mě prosím na stanici a poté spusťte samočištění.
+402;Tady jsem.
+403;Poslouchám.
+404;Zdravím vás.
+405;Co se děje?
+406;S čím vám mohu pomoci?
+407;Co pro vás mohu udělat?
+408;Ano?
+421;Hlasový balíček byl úspěšně nastaven.
+424;Přeneste prosím robota na otevřené místo a spusťte úkol znovu.
+426;Robot uklouzl a uvízl. Zkuste to prosím později.
+433;Začínám dodatečný úklid.
+434;Úklid navíc je dokončen. Pokračuji v úklidu.
+435;Okamžitě opouštím tuto oblast.
+s436;Jelzőhang
+437;Problém je vyřešen. Stiskněte tlačítko pro pokračování v práci.
+438;Nárazník je zaseknutý. Jemně prosím poklepejte na nárazník na přední straně robota a zkontrolujte, zda se vrací zpět.
+439;Kryt laserového senzoru je zaseknutý. Jemně prosím poklepejte na pohyblivou část krytu a zkontrolujte, zda se vrací zpět.
+441;Hlavní kartáč je zablokovaný namotanými nečistotami. Vyjměte ho prosím, vyčistěte a vraťte zpět.
+442;Boční kartáč je zablokovaný namotanými nečistotami. Sejměte ho prosím, vyčistěte a vraťte zpět.
+443;Hnací kolo je zaseknuté. Odstraňte prosím namotané nečistoty.
+444;Postavte prosím robota na otevřené místo a spusťte úkol znovu.
+445;Mopovací pad spadl. Najděte ho prosím poblíž a nasaďte zpět.
+446;Kotouč pro upevnění mopovacího padu je zaseknutý nebo namotaný. Sejměte ho prosím a vyčistěte.
+447;Stanice není připojena k napájení. Zkontrolujte to prosím a poté postavte robota na stanici k nabíjení.
+448;Nádrž na špinavou vodu v robotovi není vložena. Vložte ji prosím a spusťte úkol znovu.
+449;Úklid nelze spustit na koberci. Postavte robota prosím na tvrdou podlahu a zkuste to znovu.
+450;Robot nemůže spustit úkol v zakázané zóně. Přeneste prosím robota do povolené oblasti a spusťte úkol znovu.
+451;Robot nemůže spustit úkol ve skryté zóně. Přeneste prosím robota mimo skrytou oblast a spusťte úkol znovu.
+452;Chyba ultrazvukového senzoru. Otočte prosím robota, otřete bílý kulatý otvor na jeho spodní straně a restartujte zařízení.
+453;Chyba senzoru okrajů. Otřete prosím černý senzor na pravé straně robota a spusťte úkol znovu.
+454;V nádrži na čistou vodu brzy dojde voda. Doplňte ji prosím včas, aby úklid probíhal bez přerušení.
+455;Nádrž na čistou vodu není na svém místě. Nasaďte mi prosím nádrž na čistou vodu.
+456;Nádrž na špinavou vodu je plná nebo není vložena. Zkontrolujte prosím nádrž na špinavou vodu.
+457;Nádrž na špinavou vodu je plná nebo není vložena. Zkontrolujte prosím nádrž na špinavou vodu.
+458;Sáček na prach není na svém místě. Ujistěte se prosím, že je správně nasazený.
+459;Mopovací pad není na svém místě. Ujistěte se prosím, že je mopovací pad nasazený zpět na robotovi.
+460;Deodoračnímu modulu nádrže na špinavou vodu skončila životnost. Vyměňte ho prosím včas.
+463;Vítá vás robotický vysavač Dreame. Otevřete prosím kryt, naskenujte QR kód a stáhněte si aplikaci Dreame pro další kroky.
+464;Aby úkol proběhl úspěšně, postavte robota před spuštěním na stanici. Když uslyšíte hlášku „Začínám nabíjení“, je robot nasazený správně.
+465;Před spuštěním postavte robota na stanici. Když uslyšíte hlášku „Začínám nabíjení“, je robot nasazený správně.
+466;Otevřete prosím dveře místností, které se mají uklidit, a odstraňte z podlahy překážky.
+467;Vraťte prosím robota na stanici a poté spusťte mapování znovu.
+468;Zkontrolujte prosím v aplikaci, zda jsou údaje mapy přesné.
+469;Zkuste robotovi říct „Ahoj Dreame, spusť úklid“.
+470;Jsem připraven. Zkuste robotovi říct „Ahoj Dreame, spusť úklid“.
+471;Zkuste robotovi říct „Ahoj Dreame, zvyš sání“.
+472;Zkuste robotovi říct „Ahoj Dreame, zvyš vlhkost mopovacího padu“.
+473;Pro změnu režimu zkuste robotovi říct „Ahoj Dreame, vysávej a mopuj“.
+474;Pro změnu režimu zkuste robotovi říct „Ahoj Dreame, mopuj“.
+475;Pro spuštění místního úklidu zkuste robotovi říct „Ahoj Dreame, pojď sem uklidit“.
+476;Pro změnu režimu zkuste robotovi říct „Ahoj Dreame, po vysávání mopuj“.
+477;Pro spuštění celého úklidu zkuste robotovi říct „Ahoj Dreame, spusť úklid“.
+478;Robot se vrací do stanice umýt mopovací pad a poté bude pokračovat v úkolu.
+479;Jsem připraven. Spusťte prosím úkol znovu.
+480;Aby další úkoly proběhly úspěšně, zkontrolujte prosím, zda je v nádrži na čistou vodu dostatek vody.
+481;Spouštím automatické vysypávání.
+482;Probíhá vysypávání vysavače, poté bude následovat vysypávání robota.
+483;Probíhá automatické vysypávání, poté bude následovat mytí mopovacího padu.
+484;Probíhá automatické vysypávání, poté začne úklid.
+485;Probíhá vysypávání robota, poté bude následovat vysypávání vysavače.
+486;Probíhá mytí mopovacího padu, poté bude následovat automatické vysypávání.
+487;Ujistěte se prosím, že je robot na stanici.
+s488;Jelzőhang
+489;Jsem v inteligentním režimu. Řekněte prosím „Ukonči úkol“ a zkuste to znovu.
+490;Dobře, přepínám do vlastního režimu. Začínám mopování.
+491;Dobře, přepínám do vlastního režimu. Začínám vysávání.
+492;Dobře, začínám úklid obývacího pokoje. Zkontrolujte prosím, že jsou dveře otevřené.
+493;Dobře, začínám úklid ložnice. Zkontrolujte prosím, že jsou dveře otevřené.
+494;Dobře, začínám úklid hlavní ložnice. Zkontrolujte prosím, že jsou dveře otevřené.
+495;Dobře, začínám úklid pokoje pro hosty. Zkontrolujte prosím, že jsou dveře otevřené.
+496;Dobře, začínám úklid pracovny. Zkontrolujte prosím, že jsou dveře otevřené.
+497;Dobře, začínám úklid kuchyně. Zkontrolujte prosím, že jsou dveře otevřené.
+498;Dobře, začínám úklid jídelny. Zkontrolujte prosím, že jsou dveře otevřené.
+499;Dobře, začínám úklid koupelny. Zkontrolujte prosím, že jsou dveře otevřené.
+500;Dobře, začínám úklid balkonu. Zkontrolujte prosím, že jsou dveře otevřené.
+501;Dobře, začínám úklid chodby. Zkontrolujte prosím, že jsou dveře otevřené.
+502;Dobře, začínám úklid technické místnosti. Zkontrolujte prosím, že jsou dveře otevřené.
+503;Dobře, začínám úklid šatny. Zkontrolujte prosím, že jsou dveře otevřené.
+504;Dobře, začínám úklid předsíně. Zkontrolujte prosím, že jsou dveře otevřené.
+505;Dobře, začínám úklid kanceláře. Zkontrolujte prosím, že jsou dveře otevřené.
+506;Dobře, začínám úklid posilovny. Zkontrolujte prosím, že jsou dveře otevřené.
+507;Dobře, začínám úklid odpočinkového koutu. Zkontrolujte prosím, že jsou dveře otevřené.
+508;Dobře, zvýšil jsem hlasitost.
+509;Dobře, snížil jsem hlasitost.
+510;Dobře, ukončil jsem práci.
+511;Omlouvám se, robot právě neprovádí žádný úkol.
+512;Na mapě není žádný nábytek pro mazlíčky. Přidejte ho prosím v aplikaci.
+513;Dobře, jedu uklidit okolí nábytku pro mazlíčky.
+515;Zdravím vás, zvedněte prosím nohy, abych mohl uklidit pod nimi.
+516;Začínám hledat mazlíčka.
+517;Našel jsem mazlíčka. Vracím se nabíjet.
+518;Mazlíčka jsem nenašel. Vracím se nabíjet.
+522;Jaký problém chcete nahlásit?
+523;Popište prosím problém podrobněji.
+524;Prosím, přeneste mě tam, kde nastal problém.
+525;Prosím, počkejte, probíhá analýza.
+526;Stav baterie je 100 procent.
+527;Stav baterie je 99 procent.
+528;Stav baterie je 98 procent.
+529;Stav baterie je 97 procent.
+530;Stav baterie je 96 procent.
+531;Stav baterie je 95 procent.
+532;Stav baterie je 94 procent.
+533;Stav baterie je 93 procent.
+534;Stav baterie je 92 procent.
+535;Stav baterie je 91 procent.
+536;Stav baterie je 90 procent.
+537;Stav baterie je 89 procent.
+538;Stav baterie je 88 procent.
+539;Stav baterie je 87 procent.
+540;Stav baterie je 86 procent.
+541;Stav baterie je 85 procent.
+542;Stav baterie je 84 procent.
+543;Stav baterie je 83 procent.
+544;Stav baterie je 82 procent.
+545;Stav baterie je 81 procent.
+546;Stav baterie je 80 procent.
+547;Stav baterie je 79 procent.
+548;Stav baterie je 78 procent.
+549;Stav baterie je 77 procent.
+550;Stav baterie je 76 procent.
+551;Stav baterie je 75 procent.
+552;Stav baterie je 74 procent.
+553;Stav baterie je 73 procent.
+554;Stav baterie je 72 procent.
+555;Stav baterie je 71 procent.
+556;Stav baterie je 70 procent.
+557;Stav baterie je 69 procent.
+558;Stav baterie je 68 procent.
+559;Stav baterie je 67 procent.
+560;Stav baterie je 66 procent.
+561;Stav baterie je 65 procent.
+562;Stav baterie je 64 procent.
+563;Stav baterie je 63 procent.
+564;Stav baterie je 62 procent.
+565;Stav baterie je 61 procent.
+566;Stav baterie je 60 procent.
+567;Stav baterie je 59 procent.
+568;Stav baterie je 58 procent.
+569;Stav baterie je 57 procent.
+570;Stav baterie je 56 procent.
+571;Stav baterie je 55 procent.
+572;Stav baterie je 54 procent.
+573;Stav baterie je 53 procent.
+574;Stav baterie je 52 procent.
+575;Stav baterie je 51 procent.
+576;Stav baterie je 50 procent.
+577;Stav baterie je 49 procent.
+578;Stav baterie je 48 procent.
+579;Stav baterie je 47 procent.
+580;Stav baterie je 46 procent.
+581;Stav baterie je 45 procent.
+582;Stav baterie je 44 procent.
+583;Stav baterie je 43 procent.
+584;Stav baterie je 42 procent.
+585;Stav baterie je 41 procent.
+586;Stav baterie je 40 procent.
+587;Stav baterie je 39 procent.
+588;Stav baterie je 38 procent.
+589;Stav baterie je 37 procent.
+590;Stav baterie je 36 procent.
+591;Stav baterie je 35 procent.
+592;Stav baterie je 34 procent.
+593;Stav baterie je 33 procent.
+594;Stav baterie je 32 procent.
+595;Stav baterie je 31 procent.
+596;Stav baterie je 30 procent.
+597;Stav baterie je 29 procent.
+598;Stav baterie je 28 procent.
+599;Stav baterie je 27 procent.
+600;Stav baterie je 26 procent.
+601;Stav baterie je 25 procent.
+602;Stav baterie je 24 procent.
+603;Stav baterie je 23 procent.
+604;Stav baterie je 22 procent.
+605;Stav baterie je 21 procent.
+606;Stav baterie je 20 procent.
+607;Stav baterie je 19 procent.
+608;Stav baterie je 18 procent.
+609;Stav baterie je 17 procent.
+610;Stav baterie je 16 procent.
+611;Stav baterie je 15 procent.
+612;Stav baterie je 14 procent.
+613;Stav baterie je 13 procent.
+614;Stav baterie je 12 procent.
+615;Stav baterie je 11 procent.
+616;Stav baterie je 10 procent.
+617;Stav baterie je 9 procent.
+618;Stav baterie je 8 procent.
+619;Stav baterie je 7 procent.
+620;Stav baterie je 6 procent.
+621;Stav baterie je 5 procent.
+622;Stav baterie je 4 procenta.
+623;Stav baterie je 3 procenta.
+624;Stav baterie je 2 procenta.
+625;Stav baterie je 1 procento.
+626;Stav baterie je 0 procent.
+629;Bohužel vás nevidím. Řekněte prosím „Jsem tady“ a budu pokračovat v hledání.
+630;Vítá vás robotický vysavač Mova. Otevřete prosím kryt, naskenujte QR kód a stáhněte si aplikaci pro další nastavení.
+631;Vítá vás robotický vysavač Trover. Otevřete prosím kryt, naskenujte QR kód a stáhněte si aplikaci pro další nastavení.
+632;Probíhá změna jazyka hlasového asistenta. Bude to trvat přibližně 30 sekund.
+633;Změna jazyka se nezdařila. Přejděte prosím do nastavení a zkuste to znovu.
+634;Začínám stlačovat nečistoty v nádobě na prach.
+636;Mopovací pad je mírně znečištěný. Vraťte prosím robota do stanice, aby se automaticky vyčistil.
+638;Začínám doplňkové vysypávání.
+639;Nasaďte prosím filtr do mycí vaničky.
+641;Jsem připraven. Zkuste robotovi říct: „Ahoj Mova, spusť úklid“.
+642;Zkuste robotovi říct: „Ahoj Mova, zvyš sání“.
+643;Zkuste robotovi říct: „Ahoj Mova, zvyš vlhkost mopovacího padu“.
+644;Pro změnu režimu zkuste robotovi říct: „Ahoj Mova, vysávej a mopuj“.
+645;Pro změnu režimu zkuste robotovi říct: „Ahoj Mova, mopuj“.
+646;Pro spuštění místního úklidu zkuste robotovi říct: „Ahoj Mova, pojď uklidit sem“.
+647;Pro změnu režimu zkuste robotovi říct: „Ahoj Mova, po vysávání mopuj“.
+648;Pro spuštění celého úklidu zkuste robotovi říct: „Ahoj Mova, spusť úklid“.
+658;Odvápňovací modul je opotřebovaný. Vyměňte ho prosím včas.
+659;Bohužel jsem nerozuměl. Můžete mi říct „Ahoj Mova, co umíš?“ a poznáte moje schopnosti.
+660;Bohužel jsem nerozuměl. Můžete mi říct „Ahoj Truver, co umíš?“ a poznáte moje schopnosti.
+661;Čistím dno stanice. Bude to trvat přibližně 45 až 60 sekund.
+662;Připravuji elektrolyzovanou vodu a začínám čistit mopovací pad.
+663;Opakovaně jsem zjistil nesprávnou hladinu vody v mycí vaničce. Vyčistěte prosím filtr a spodní část mycí vaničky a spusťte úkol znovu.
+664;Zkuste robotovi říct: „Ahoj Truver, spusť úklid“.
+665;Jsem připraven. Zkuste robotovi říct: „Ahoj Truver, spusť úklid“.
+666;Zkuste robotovi říct: „Ahoj Truver, zvyš sání“.
+667;Zkuste robotovi říct: „Ahoj Truver, zvyš vlhkost mopovacího padu“.
+668;Pro změnu režimu zkuste robotovi říct: „Ahoj Truver, po vysávání mopuj“.
+669;Pro změnu režimu zkuste robotovi říct: „Ahoj Truver, vysávej a mopuj“.
+670;Pro spuštění místního úklidu zkuste robotovi říct: „Ahoj Truver, pojď uklidit sem“.
+671;Pro změnu režimu zkuste robotovi říct: „Ahoj Truver, po vysávání mopuj“.
+672;Pro spuštění celého úklidu zkuste robotovi říct: „Ahoj Truver, spusť úklid“.
+673;Mechanické rameno je pravděpodobně zablokované namotanými nečistotami. Vyčistěte ho prosím a poté zařízení restartujte.
+677;Určená oblast není dostupná. Zkuste prosím odstranit zakázané zóny nebo neprůchodné prahy na cestě.
+678;Cesta je zablokovaná. Zkuste prosím odstranit zakázané zóny nebo neprůchodné prahy, případně robota z této oblasti přeneste.
+679;Robot je v zakázané zóně nebo na neprůchodném prahu. Přeneste ho prosím z této oblasti.
+681;Rozumím, pokračuji v úklidu.
+682;Držák mopovacího padu se zasekl.
+683;Držák mopovacího padu není nasazený. Nasaďte ho prosím a zkuste to znovu.
+s684;Macskanyávogás
+s685;Kutyaugatás
+s686;Lépések
+s687;Macskadorombolás
+s688;Fényképezés hang
+689;Začínám sušit nádobu na prach a sáček na prach.
+690;Sušení nádoby na prach a sáčku na prach je pozastaveno.
+694;Zkuste robotovi říct: „Ahoj Mova, spusť úklid“.
